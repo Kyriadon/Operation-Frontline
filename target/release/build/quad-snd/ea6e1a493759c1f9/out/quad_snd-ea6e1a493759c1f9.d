@@ -1,0 +1,10 @@
+C:\Users\Taimur Khan\Downloads\Operation-Frostline\Operation-Frostline\target\release\build\quad-snd/ea6e1a493759c1f9\out\quad_snd-ea6e1a493759c1f9.d: C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\lib.rs C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\error.rs C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\wasapi_snd.rs C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\mixer.rs
+
+C:\Users\Taimur Khan\Downloads\Operation-Frostline\Operation-Frostline\target\release\build\quad-snd/ea6e1a493759c1f9\out\libquad_snd-ea6e1a493759c1f9.rlib: C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\lib.rs C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\error.rs C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\wasapi_snd.rs C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\mixer.rs
+
+C:\Users\Taimur Khan\Downloads\Operation-Frostline\Operation-Frostline\target\release\build\quad-snd/ea6e1a493759c1f9\out\libquad_snd-ea6e1a493759c1f9.rmeta: C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\lib.rs C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\error.rs C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\wasapi_snd.rs C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\mixer.rs
+
+C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\lib.rs:
+C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\error.rs:
+C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\wasapi_snd.rs:
+C:\Users\Taimur\ Khan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quad-snd-0.2.8\src\mixer.rs:

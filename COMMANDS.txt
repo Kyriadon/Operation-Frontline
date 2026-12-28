@@ -1,0 +1,14 @@
+EASY WAY: double-click run.bat
+
+BY HAND (Command Prompt, one line at a time)
+
+cd %USERPROFILE%\Downloads\Operation-Frostline
+rustup toolchain install stable-x86_64-pc-windows-gnu
+rustup override set stable-x86_64-pc-windows-gnu
+if not exist libs mkdir libs
+copy /Y C:\Windows\System32\imm32.dll libs\
+set RUSTFLAGS=-L native=libs
+cargo run --release
+
+No Visual Studio needed.
+"set RUSTFLAGS" only lasts while that window stays open.
